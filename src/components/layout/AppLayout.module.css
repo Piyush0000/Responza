@@ -1,0 +1,87 @@
+.wrapper {
+  display: flex;
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.meshBg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: var(--bg-base);
+  overflow: hidden;
+}
+
+.meshBlob1, .meshBlob2, .meshBlob3 {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.15;
+  animation: floatMesh 20s infinite alternate ease-in-out;
+}
+
+.meshBlob1 {
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, var(--color-primary), transparent);
+  top: -100px;
+  right: -100px;
+}
+
+.meshBlob2 {
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, var(--color-accent), transparent);
+  bottom: -100px;
+  left: -50px;
+  animation-duration: 25s;
+  animation-delay: -5s;
+}
+
+.meshBlob3 {
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, #f472b6, transparent);
+  top: 40%;
+  left: 30%;
+  animation-duration: 30s;
+  animation-delay: -10s;
+}
+
+@keyframes floatMesh {
+  from { transform: translate(0, 0) scale(1); }
+  to { transform: translate(100px, 50px) scale(1.1); }
+}
+
+.main {
+  flex: 1;
+  margin-left: var(--sidebar-width);
+  padding-top: var(--navbar-height);
+  transition: all var(--transition-smooth);
+  min-height: 100vh;
+  position: relative;
+  z-index: 1;
+}
+
+.content {
+  padding: var(--space-8);
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+}
+
+@media (max-width: 1024px) {
+  .content {
+    padding: var(--space-6);
+  }
+}
+
+@media (max-width: 768px) {
+  .main {
+    margin-left: 0;
+  }
+  .content {
+    padding: var(--space-4);
+  }
+}
+

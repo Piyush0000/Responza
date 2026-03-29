@@ -1,0 +1,123 @@
+[
+  {
+    "title": "nwkengernpernpgoerp",
+    "description": "vbdbernetrhb",
+    "category": "security",
+    "reward": "56",
+    "visibility": "public",
+    "rewardType": "wallet",
+    "couponCode": "",
+    "couponPlatform": "",
+    "duration": "1w",
+    "questions": [
+      {
+        "id": "q1",
+        "text": "ewovniernviner",
+        "options": [
+          "evbrbenbern",
+          "breberberbre"
+        ]
+      },
+      {
+        "id": "q1774772115088",
+        "text": "rberbernrener",
+        "options": [
+          "breernern",
+          "berbrebner",
+          "breberberner"
+        ]
+      },
+      {
+        "id": "q1774772126938",
+        "text": "like master union ?",
+        "options": [
+          "",
+          ""
+        ]
+      }
+    ],
+    "id": "survey_1774772153642",
+    "responses": 0,
+    "createdAt": "2026-03-29T08:15:53.642Z",
+    "status": "active",
+    "gradient": 4
+  },
+  {
+    "title": "ewfewgweg",
+    "description": "rgregregerg",
+    "category": "governance",
+    "reward": "",
+    "visibility": "public",
+    "rewardType": "coupon",
+    "duration": "1w",
+    "questions": [
+      {
+        "id": "q1",
+        "text": "ewvgewgvew",
+        "options": [
+          "vevewvw",
+          "vevwvev"
+        ]
+      }
+    ],
+    "id": "survey_1774771770828",
+    "responses": 1,
+    "createdAt": "2026-03-29T08:09:30.828Z",
+    "status": "active",
+    "gradient": 3
+  },
+  {
+    "title": "new form test ",
+    "description": "testing the form ",
+    "category": "governance",
+    "reward": "56",
+    "visibility": "public",
+    "duration": "1w",
+    "questions": [
+      {
+        "id": "q1",
+        "text": "want to take a tour orf master union offics ",
+        "options": [
+          "yes ",
+          "no "
+        ]
+      },
+      {
+        "id": "q1774771014730",
+        "text": "is there any ctf organised by MU",
+        "options": [
+          "nooo",
+          "yeahh"
+        ]
+      }
+    ],
+    "id": "survey_1774771037846",
+    "responses": 1,
+    "createdAt": "2026-03-29T07:57:17.846Z",
+    "status": "active",
+    "gradient": 2
+  },
+  {
+    "title": "new form ",
+    "description": "testing ",
+    "category": "nfts",
+    "reward": "56",
+    "visibility": "public",
+    "duration": "1w",
+    "questions": [
+      {
+        "id": "q1",
+        "text": "what is this ",
+        "options": [
+          "nothing ",
+          "anything "
+        ]
+      }
+    ],
+    "id": "survey_1774770246308",
+    "responses": 4,
+    "createdAt": "2026-03-29T07:44:06.308Z",
+    "status": "active",
+    "gradient": 1
+  }
+]
