@@ -81,7 +81,7 @@ export default function DashboardPage() {
       {/* Welcome Card */}
       <div className={styles.welcomeCard}>
         <div className={styles.welcomeText}>
-          <h2>Welcome back, John 👋</h2>
+          <h2>Welcome back, Piyush 👋</h2>
           <p>You have {surveys.length} active surveys collecting responses and 2 rewards ready to claim.</p>
         </div>
         <div className={styles.welcomeActions}>

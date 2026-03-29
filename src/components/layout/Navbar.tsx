@@ -56,9 +56,10 @@ export default function Navbar({ title = 'Dashboard' }: NavbarProps) {
 
         <div className={styles.divider} />
 
-        <div className={styles.avatar} id="user-avatar" title="John Doe">
-          JD
+        <div className={styles.avatar} id="user-avatar" title="Piyush">
+          P
         </div>
+
       </div>
     </header>
   );

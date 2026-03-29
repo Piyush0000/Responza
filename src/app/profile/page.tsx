@@ -14,10 +14,10 @@ export default function ProfilePage() {
     // Simulate fetching user profile
     setTimeout(() => {
       setProfile({
-        name: 'John Doe',
-        avatar: 'JD',
+        name: 'Piyush',
+        avatar: 'P',
         wallet: '0x7a3...F29d',
-        email: 'john.doe@example.com',
+        email: 'piyush@responza.ai',
         bio: 'Blockchain researcher & DeFi enthusiast. Building the future of decentralized insights.',
         joinedAt: 'March 2026',
         stats: {
